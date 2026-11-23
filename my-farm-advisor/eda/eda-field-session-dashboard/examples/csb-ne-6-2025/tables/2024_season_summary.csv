@@ -1,0 +1,2 @@
+year,season_start,season_end,precip_total_mm,wettest_day,wettest_mm,heat_days_tmax_ge_30c,frost_days_tmin_le_0c,max_tmax_c,max_tmax_date,min_tmin_c,min_tmin_date,gdd_total_c_day,gdd_50_date,gdd_90_date
+2024,2024-03-01,2024-11-30,642.13,2024-04-25,45.35,72,34,40.1,2024-08-25,-7.4,2024-03-27,2259.9,2024-07-28,2024-09-29

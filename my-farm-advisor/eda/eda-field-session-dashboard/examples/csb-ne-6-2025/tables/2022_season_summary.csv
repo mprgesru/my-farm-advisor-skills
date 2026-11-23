@@ -1,0 +1,2 @@
+year,season_start,season_end,precip_total_mm,wettest_day,wettest_mm,heat_days_tmax_ge_30c,frost_days_tmin_le_0c,max_tmax_c,max_tmax_date,min_tmin_c,min_tmin_date,gdd_total_c_day,gdd_50_date,gdd_90_date
+2022,2022-03-01,2022-11-30,422.38,2022-05-02,33.96,94,58,40.84,2022-07-23,-14.06,2022-03-12,2314.0,2022-07-24,2022-09-21

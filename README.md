@@ -161,6 +161,17 @@ still feeds the compact soil panel of the full-season field report; the standalo
 per-field soil figure is the USDA **texture triangle** above — sand/silt/clay lives in
 the triangle, not in bar charts of unrelated numbers side by side.
 
+### One field, one season — the aligned session dashboard
+
+[`eda-field-session-dashboard`](my-farm-advisor/eda/eda-field-session-dashboard/GUIDE.md)
+draws one PNG from Sentinel NDVI, daily NASA POWER weather, and the USDA CDL
+crop-year label. The committed prototype is **`csb-ne-6`, 2025, Corn (98.5%)**:
+nine full-coverage Sentinel scenes on a shared March–November axis with
+precipitation, temperature extremes, and cumulative GDD. Coverage caveats for
+the other four years stay in the manifest rather than being smoothed away.
+
+<a href="my-farm-advisor/eda/eda-field-session-dashboard/examples/csb-ne-6-2025/output/csb-ne-6_2025_session_dashboard.png"><img src="my-farm-advisor/eda/eda-field-session-dashboard/examples/csb-ne-6-2025/output/csb-ne-6_2025_session_dashboard.png" width="640" alt="csb-ne-6 2025 field session dashboard"></a>
+
 ### Per-year crop classification anywhere — keyless satellite imagery
 
 Rendered by [`render_worldcereal.py`](my-farm-advisor/data-pipeline/src/scripts/render_worldcereal.py) and [`render_worldcereal_cdl.py`](my-farm-advisor/data-pipeline/src/scripts/render_worldcereal_cdl.py)
